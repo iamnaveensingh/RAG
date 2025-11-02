@@ -1,0 +1,33 @@
+# FastAPI & Server (Compatible with Python 3.11+)
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-multipart==0.0.20
+
+# OpenAI
+openai==1.57.2
+
+# Vector Database
+qdrant-client==1.11.3
+grpcio==1.68.1
+
+# MongoDB
+motor==3.6.0
+pymongo==4.9.1
+
+# PDF Processing
+pypdf==5.1.0
+pdfplumber==0.11.4
+
+# LangChain & Document Processing (Stable versions for Python 3.11+)
+langchain==0.2.16
+langchain-openai==0.1.25
+langchain-community==0.2.16
+langchain-qdrant==0.1.4
+langchain-core==0.2.40
+tiktoken==0.8.0
+
+# Utils
+python-dotenv==1.0.1
+watchdog==6.0.0
